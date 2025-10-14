@@ -9,7 +9,7 @@
 
 
 ## Live Demo🪧
-  Explore the live demostartion of the project at [http://127.0.0.1:8080/](https://www.santosholi.com.np/)
+  Explore the live demostartion of the project at [santosholi.com.np/](https://www.santosholi.com.np/)
 
 
 ## Usage 👥
